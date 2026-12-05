@@ -1,0 +1,23 @@
+Experiment No. 1. 
+
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools 
+
+Program:  
+
+A client is a device or application that requests a resource. A web browser is a common client. 
+
+A server stores or generates resources and sends a response to the client. 
+
+Enter a website address in the browser. The browser resolves the domain name using DNS and establishes a connection to the server. 
+
+The browser sends an HTTP request. It contains a method (such as GET), a URL/path, headers and sometimes a body. 
+
+The server processes the request and returns an HTTP response containing a status code, headers and usually a response body. 
+
+Open Developer Tools (F12) and select the Network tab. Reload the page and select a request to inspect its Headers, Payload, Preview and Response tabs. 
+
+Observe common status codes: 200 OK, 301/302 redirect, 404 Not Found and 500 Internal Server Error. 
+
+ 
+
+ 
